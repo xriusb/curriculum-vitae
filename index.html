@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Xavier Rius Borja</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+            color: #1f2937;
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
+            margin: 0;
+            padding: 0;
+        }
+
+        .cv-container {
+            max-width: 850px;
+            margin: 2rem auto;
+            background-color: white;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            display: flex;
+            min-height: 290mm; 
+            height: auto;
+            overflow: hidden;
+        }
+
+        .sidebar {
+            width: 31%;
+            background-color: #000000 !important;
+            color: white !important;
+            padding: 2.5rem 1.25rem;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .main-content {
+            width: 69%;
+            padding: 2.5rem 2rem;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .text-brand-blue {
+            color: #4D6FFF !important;
+        }
+
+        .section-title {
+            border-bottom: 2px solid #e5e7eb;
+            padding-bottom: 0.4rem;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            font-weight: 800;
+            font-size: 0.95rem;
+            color: #4D6FFF;
+        }
+
+        .sidebar-title {
+            border-bottom: 1px solid #334155;
+            padding-bottom: 0.3rem;
+            margin-bottom: 0.8rem;
+            margin-top: 1.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            font-weight: 700;
+            font-size: 0.75rem;
+            color: #4D6FFF;
+        }
+
+        .experience-item {
+            margin-bottom: 1.5rem;
+        }
+
+        .job-title {
+            font-weight: 700;
+            font-size: 1.05rem;
+            color: #111827;
+        }
+
+        .company-name {
+            color: #4b5563;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        .date-range {
+            font-size: 0.8rem;
+            color: #6b7280;
+            white-space: nowrap;
+        }
+
+        .skill-tag {
+            display: inline-block;
+            background-color: #1e293b !important;
+            color: #f1f5f9 !important;
+            padding: 0.15rem 0.5rem;
+            border-radius: 4px;
+            font-size: 0.7rem;
+            margin-bottom: 0.3rem;
+            margin-right: 0.2rem;
+        }
+
+        .nested-role {
+            border-left: 2px solid #e5e7eb;
+            padding-left: 0.8rem;
+            margin-top: 0.8rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .summary-text {
+            text-align: justify;
+            hyphens: auto;
+        }
+
+        a {
+            transition: color 0.2s;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .sidebar a {
+            color: white !important;
+        }
+
+        /* PRINT OPTIMIZATIONS */
+        @page {
+            size: A4;
+            margin: 0;
+        }
+
+        @media print {
+            body { 
+                background-color: white !important; 
+                margin: 0;
+                padding: 0;
+            }
+            .cv-container { 
+                margin: 0 !important; 
+                box-shadow: none !important; 
+                width: 100% !important; 
+                max-width: 100% !important;
+                height: 297mm !important;
+                display: flex !important;
+                overflow: hidden !important;
+            }
+            .sidebar {
+                height: 297mm !important;
+                background-color: #000000 !important;
+                -webkit-print-color-adjust: exact;
+            }
+            .main-content {
+                height: 297mm !important;
+            }
+            section, .experience-item {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="cv-container">
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <div class="mb-8">
+                <h1 class="text-3xl font-bold leading-tight">Xavier<br>Rius Borja</h1>
+                <p class="text-brand-blue font-medium mt-1.5 text-sm uppercase tracking-wide">Software Engineer</p>
+            </div>
+
+            <div class="space-y-2.5 text-[12px]">
+                <div class="flex items-center">
+                    <i class="fas fa-map-marker-alt w-5 text-brand-blue"></i>
+                    <span>Barcelona, Spain</span>
+                </div>
+                <div class="flex items-center">
+                    <i class="fas fa-phone w-5 text-brand-blue"></i>
+                    <span>+34 669 482 200</span>
+                </div>
+                <div class="flex items-center">
+                    <i class="fas fa-envelope w-5 text-brand-blue"></i>
+                    <a href="mailto:xaviriusb@gmail.com" class="break-all">xaviriusb@gmail.com</a>
+                </div>
+                <div class="flex items-center">
+                    <i class="fab fa-linkedin w-5 text-brand-blue"></i>
+                    <a href="https://www.linkedin.com/in/xavierriusborja/" target="_blank">LinkedIn Profile</a>
+                </div>
+                <div class="flex items-center">
+                    <i class="fab fa-github w-5 text-brand-blue"></i>
+                    <a href="https://github.com/xriusb" target="_blank">github.com/xriusb</a>
+                </div>
+            </div>
+
+            <h2 class="sidebar-title">Technical Skills</h2>
+            <div class="mb-3">
+                <p class="text-[9px] font-bold text-brand-blue mb-1 uppercase tracking-wider">Languages</p>
+                <div class="flex flex-wrap">
+                    <span class="skill-tag">Kotlin</span>
+                    <span class="skill-tag">Java</span>
+                    <span class="skill-tag">TypeScript</span>
+                    <span class="skill-tag">JavaScript</span>
+                    <span class="skill-tag">SQL</span>
+                </div>
+            </div>
+            <div class="mb-3">
+                <p class="text-[9px] font-bold text-brand-blue mb-1 uppercase tracking-wider">Infrastructure & Observability</p>
+                <div class="flex flex-wrap">
+                    <span class="skill-tag">AWS</span>
+                    <span class="skill-tag">Kubernetes</span>
+                    <span class="skill-tag">Apache Kafka</span>
+                    <span class="skill-tag">Datadog</span>
+                    <span class="skill-tag">OpenSearch</span>
+                    <span class="skill-tag">PostgreSQL</span>
+                    <span class="skill-tag">Docker</span>
+                    <span class="skill-tag">GitHub Actions / Jenkins</span>
+                </div>
+            </div>
+            <div class="mb-3">
+                <p class="text-[9px] font-bold text-brand-blue mb-1 uppercase tracking-wider">Practices & Methodologies</p>
+                <div class="flex flex-wrap">
+                    <span class="skill-tag">DDD</span>
+                    <span class="skill-tag">TDD</span>
+                    <span class="skill-tag">Clean Code</span>
+                    <span class="skill-tag">CI/CD</span>
+                    <span class="skill-tag">Scrum</span>
+                    <span class="skill-tag">Accelerate (DORA)</span>
+                </div>
+            </div>
+
+            <h2 class="sidebar-title">Education</h2>
+            <div class="space-y-3 text-[10px]">
+                <div>
+                    <p class="font-bold text-gray-200 leading-tight">MSc Web App & Website Development</p>
+                    <p class="text-gray-400 italic">UOC (Universitat Oberta de Catalunya)</p>
+                </div>
+                <div>
+                    <p class="font-bold text-gray-200 leading-tight">BSc Computer Software Engineering</p>
+                    <p class="text-gray-400 italic">UOC (Universitat Oberta de Catalunya)</p>
+                </div>
+                <div>
+                    <p class="font-bold text-gray-200 leading-tight">MSc Project Management</p>
+                    <p class="text-gray-400 italic">IL3 Institut de Formació Contínua (UB)</p>
+                </div>
+                <div>
+                    <p class="font-bold text-gray-200 leading-tight">Higher Engineering in Telecoms</p>
+                    <p class="text-gray-400 italic">La Salle (Ramón Llull University)</p>
+                </div>
+            </div>
+
+            <h2 class="sidebar-title">Languages</h2>
+            <div class="text-[10.5px] space-y-1">
+                <p><span class="font-bold">Catalan & Spanish:</span> Native</p>
+                <p><span class="font-bold">English:</span> High (Cambridge CAE)</p>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+            <section class="mb-8">
+                <h2 class="section-title">Professional Summary</h2>
+                <p class="summary-text text-[13px] leading-relaxed text-gray-700">
+                    Analytical Software Engineer with a 20-year professional trajectory spanning software development and broadcast engineering. 
+                    Passionate about <strong>Domain-Driven Design (DDD)</strong> and implementing industry best practices to build maintainable, 
+                    event-driven systems. Dedicated to <strong>Clean Code</strong>, <strong>TDD</strong>, and developing cloud-native 
+                    solutions for high-traffic platforms.
+                </p>
+            </section>
+
+            <section>
+                <h2 class="section-title">Professional Experience</h2>
+
+                <!-- Adevinta -->
+                <div class="experience-item">
+                    <div class="flex justify-between items-baseline">
+                        <h3 class="job-title">Back End Engineer</h3>
+                        <span class="date-range text-gray-500 font-medium">Aug 2021 – Present</span>
+                    </div>
+                    <p class="company-name">Adevinta Spain</p>
+                    <ul class="list-disc list-outside ml-4 mt-2 text-[12px] text-gray-700 space-y-1.5">
+                        <li>Developing and maintaining high-performance backend systems using <strong>Kotlin</strong> and <strong>Spring Boot</strong>.</li>
+                        <li>Applying <strong>DDD</strong> principles to manage complex business logic and ensure long-term system scalability.</li>
+                        <li>Managing distributed data streams and event-driven communication via <strong>Apache Kafka</strong> to facilitate decoupled microservices.</li>
+                        <li>Leveraging <strong>AWS</strong> and <strong>Kubernetes</strong> for containerized orchestration, utilizing <strong>Datadog</strong> and <strong>OpenSearch</strong> for full-stack observability and logging.</li>
+                    </ul>
+                </div>
+
+                <!-- Touché -->
+                <div class="experience-item">
+                    <div class="flex justify-between items-baseline">
+                        <h3 class="job-title">Java Back End Engineer</h3>
+                        <span class="date-range">Mar 2021 – Jul 2021</span>
+                    </div>
+                    <p class="company-name">Touché</p>
+                    <p class="mt-1.5 text-[12px] text-gray-700">
+                        Developed high-performance backend services using the <strong>Micronaut</strong> framework and <strong>RxJava</strong> for reactive programming.
+                    </p>
+                </div>
+
+                <!-- Beabloo -->
+                <div class="experience-item">
+                    <div class="flex justify-between items-baseline">
+                        <h3 class="job-title">Java Back End Developer</h3>
+                        <span class="date-range">Dec 2020 – Feb 2021</span>
+                    </div>
+                    <p class="company-name">Beabloo</p>
+                </div>
+
+                <!-- Merkle / Sky -->
+                <div class="experience-item">
+                    <div class="flex justify-between items-baseline">
+                        <h3 class="job-title">Software Developer</h3>
+                        <span class="date-range">Apr 2019 – Nov 2020</span>
+                    </div>
+                    <p class="company-name">Merkle EMEA (Sky UK)</p>
+                    
+                    <div class="nested-role">
+                        <div class="flex justify-between">
+                            <p class="text-[12.5px] font-bold text-gray-800">Junior Full Stack Developer</p>
+                            <span class="text-[11px] text-gray-500">Feb 2020 – Nov 2020</span>
+                        </div>
+                        <ul class="list-disc ml-4 text-[12px] text-gray-700 mt-1">
+                            <li>Developed responsive interfaces using <strong>Aurelia and Redux</strong> for Sky UK's web platforms.</li>
+                            <li>Ensured front-end quality via <strong>TDD</strong> utilizing Jasmine, Karma, and Sinon.JS.</li>
+                        </ul>
+                    </div>
+
+                    <div class="nested-role">
+                        <div class="flex justify-between">
+                            <p class="text-[12.5px] font-bold text-gray-800">Junior Java Backend Developer</p>
+                            <span class="text-[11px] text-gray-500">Apr 2019 – Jan 2020</span>
+                        </div>
+                        <ul class="list-disc ml-4 text-[12px] text-gray-700 mt-1.5 space-y-1">
+                            <li>Developed modular <strong>Java 8</strong> and <strong>Spring</strong> services, utilizing RESTful APIs for integration and <strong>Oracle</strong> for data management.</li>
+                            <li>Optimized delivery via <strong>Clean Code</strong> principles, <strong>Docker</strong> containerization, and automated <strong>Jenkins</strong> CI/CD pipelines.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Early Career -->
+                <div class="mt-6 border-t pt-4">
+                    <h2 class="section-title">Previous Background</h2>
+                    <div class="space-y-3 text-[12px]">
+                        <div class="flex justify-between items-start gap-4">
+                            <p class="flex-grow">
+                                <span class="font-bold text-gray-800">Broadcast Engineer / Project Manager</span> 
+                                <span class="text-[11px] text-gray-500 font-normal">at</span> 
+                                <span class="text-gray-600 font-medium">Unitecnic (Mediapro Group)</span>
+                            </p>
+                            <span class="date-range mt-0.5">2014 – 2017</span>
+                        </div>
+                        <div class="flex justify-between items-start gap-4">
+                            <p class="flex-grow">
+                                <span class="font-bold text-gray-800">Technical Director</span> 
+                                <span class="text-[11px] text-gray-500 font-normal">at</span> 
+                                <span class="text-gray-600 font-medium">25 Televisió</span>
+                            </p>
+                            <span class="date-range mt-0.5">2011 – 2014</span>
+                        </div>
+                        <div class="flex justify-between items-start gap-4">
+                            <p class="flex-grow">
+                                <span class="font-bold text-gray-800">Broadcast Control Operator</span> 
+                                <span class="text-[11px] text-gray-500 font-normal">at</span> 
+                                <span class="text-gray-600 font-medium">Televisió de Catalunya (TV3)</span>
+                            </p>
+                            <span class="date-range mt-0.5">2006 – 2011</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>
