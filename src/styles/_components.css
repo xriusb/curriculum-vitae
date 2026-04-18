@@ -1,0 +1,73 @@
+/* Components — named visual elements */
+
+.text-brand-blue {
+    color: #4D6FFF !important;
+}
+
+.section-title {
+    border-bottom: 2px solid #e5e7eb;
+    padding-bottom: 0.4rem;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-weight: 800;
+    font-size: 0.95rem;
+    color: #4D6FFF;
+}
+
+.sidebar-title {
+    border-bottom: 1px solid #334155;
+    padding-bottom: 0.3rem;
+    margin-bottom: 0.8rem;
+    margin-top: 1.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    font-weight: 700;
+    font-size: 0.75rem;
+    color: #4D6FFF;
+}
+
+.experience-item {
+    margin-bottom: 1.5rem;
+}
+
+.job-title {
+    font-weight: 700;
+    font-size: 1.05rem;
+    color: #111827;
+}
+
+.company-name {
+    color: #4b5563;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.date-range {
+    font-size: 0.8rem;
+    color: #6b7280;
+    white-space: nowrap;
+}
+
+.skill-tag {
+    display: inline-block;
+    background-color: #1e293b !important;
+    color: #f1f5f9 !important;
+    padding: 0.15rem 0.5rem;
+    border-radius: 4px;
+    font-size: 0.7rem;
+    margin-bottom: 0.3rem;
+    margin-right: 0.2rem;
+}
+
+.nested-role {
+    border-left: 2px solid #e5e7eb;
+    padding-left: 0.8rem;
+    margin-top: 0.8rem;
+    margin-bottom: 0.8rem;
+}
+
+.summary-text {
+    text-align: justify;
+    hyphens: auto;
+}

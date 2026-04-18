@@ -1,0 +1,13 @@
+{
+  "name": "curriculum-vitae",
+  "version": "1.0.0",
+  "description": "Xavier Rius Borja — CV website",
+  "private": true,
+  "scripts": {
+    "dev": "tailwindcss -i ./src/styles/main.css -o ./dist/styles.css --watch",
+    "build": "tailwindcss -i ./src/styles/main.css -o ./dist/styles.css --minify"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.0"
+  }
+}
